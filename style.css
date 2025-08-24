@@ -1,0 +1,32 @@
+#terminal{
+  width: 80%;
+  max-width: 900px;
+  width: 80%;
+  max-width: 900px;
+}
+body {
+  margin: 0;
+  background: #000; /* classic terminal */
+  color: #00ff00;   /* neon green */
+  font-family: 'Fira Code', monospace;
+}
+#output {
+  white-space: pre-wrap; /* keeps formatting */
+}
+
+#input-line {
+  display: flex;
+}
+
+.prompt {
+  margin-right: 8px;
+}
+
+input {
+  background: transparent;
+  border: none;
+  color: inherit;
+  flex: 1;
+  outline: none;
+  font: inherit;
+}
