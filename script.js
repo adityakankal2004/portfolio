@@ -11,3 +11,9 @@ const commands = {
 const input = document.getElementById("input-line")
 const output = document.getElementById("output");
 
+//Enter key press
+input.addEventListener("keydown",(e) => {
+    if(e.key === "Enter"){
+        console.log("Pressed enter");
+    }
+})
